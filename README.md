@@ -19,7 +19,7 @@ OpenRung 桌面客户端：开源中继网络，帮助在网络受限时访问�
 
 1. 打开上面的 Releases 页面，最上面一条 `desktop-vX.Y.Z` 就是最新版，下载 `OpenRung-windows-amd64.zip`。
 2. 先完全退出正在运行的 OpenRung（任务栏右下角托盘图标 → 退出）。
-3. 解压压缩包，把里面 4 个文件（`OpenRung.exe`、`LICENSE`、`THIRD_PARTY_NOTICES.md`、`THIRD_PARTY_NOTICES.txt`）复制到 `D:\Program Files\OpenRung\` 覆盖旧文件。
+3. 解压压缩包，把里面 4 个文件（`OpenRung.exe`、`LICENSE`、`THIRD_PARTY_NOTICES.md`、`THIRD_PARTY_NOTICES.txt`）复制到 `D:/Program Files\OpenRung\` 覆盖旧文件。
 4. 重新打开 OpenRung 即可。
 5. 也可以不手动：连上以后在软件内检查更新，它会从官方 GitHub 下载并校验新版，下次启动自动生效。
 
@@ -27,4 +27,5 @@ OpenRung 桌面客户端：开源中继网络，帮助在网络受限时访问�
 
 | 日期 | 本机版本 | 说明 |
 | --- | --- | --- |
-| 2026-12-28 | v1.0.0（2026-11-13 的文件） | 已装于 `D:\Program Files\OpenRung`；官方最新为 v1.2.1，待升级 |
+| 2026-11-29 | v1.0.0 | 最初安装于 `D:/Program Files\OpenRung` |
+| 2026-12-28 | v1.2.1 | 已关闭程序并覆盖升级到官方最新版（旧版 v1.0.0 已备份） |
